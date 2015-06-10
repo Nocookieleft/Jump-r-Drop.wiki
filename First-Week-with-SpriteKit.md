@@ -6,7 +6,6 @@ Well it's the first week, so everything's new! Learned about SpriteKit and how i
 
 Finished:
 
-
 - proposal
 
 
@@ -17,7 +16,7 @@ Working on:
 - update function
 - sequences of actions
 - duration of actions
-- 
 
 To do:
 
+- 
