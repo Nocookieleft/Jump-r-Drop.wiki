@@ -1,6 +1,10 @@
 Jump 'r Drop
 =============
+New this week: Learned how the update function should NOT call for SKactions, as it'll call for an action a second time before the first called action has finished. In other words: frames are updated faster than actions should (in my case) be performed. Let the actions run in separate functions, calling upon themselves at the moment they've completed their action. Learned about scaling the avatar; in this case I've scaled the x value of the sprite, resulting in a vertical flipping animation. This however affected the way the sprite thought it was positioned on the screen, resulting in different movement. Therefore the move function of the avatar needed to be adjusted as well. Furthermore managed to separate the classes and functions more, keeping most actions in the class they affect. 
 
+
+Tuesday
+-----------
 ####Finished:
 
 - jump animation of the avatar
@@ -18,8 +22,15 @@ Jump 'r Drop
 - Restart function and Game Over scene: does not load correctly
 
 
+
 ###To do:
 
 - Highscores: keep track of scores / save them / present them at end of game
 - Game Over Screen: ask for name and present scores
 - Overall relations: platforms / gravity / avatar etc
+
+
+
+
+Wednesday
+----------
