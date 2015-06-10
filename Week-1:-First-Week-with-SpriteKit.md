@@ -19,4 +19,4 @@ Working on:
 
 To do:
 
-- 
+- basically everything: Player class, MovingLevel, Gamescene and platforms... get every action in the class according to it 
