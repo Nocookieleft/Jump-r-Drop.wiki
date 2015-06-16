@@ -30,5 +30,23 @@ Tuesday
 
 
 
-Wednesday
+Thursday
 ----------
+
+###Finished:
+- setting up the basic movement of the player's avatar
+- setting up basic background and letting it move
+
+###Working on:
+
+- platforms populating the screen according to a certain height and width
+- relationship of the platforms with the avatar
+- game over scene and a button for starting a new game--> managed to get the game over scene to load but implementing a button is yet another thing
+- game over state --> stopping all processes, as they are now jittering all over the screen
+
+###To do:
+
+- highscores
+- popover view to input name
+- better platforms
+- something to measure progress of the player
