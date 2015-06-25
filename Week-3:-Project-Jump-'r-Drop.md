@@ -62,11 +62,15 @@ get a restart button and a pause screen
 Friday
 -------
 
-###Finished:
+###Finished: 
+making a pause button with a pause-image to pause the screen, responding to touch and taking into consideration where the user has touched the screen (as not to render the jump-function useless)
+making a floor-image to work for the sprite 
+
 
 ###Working on:
+refine the workings of the paused game and pause-menu 
 
 ###To do:
-
+get one of the two of the platform generators to work as preferred. 
 
 
