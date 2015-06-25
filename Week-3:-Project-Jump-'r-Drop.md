@@ -32,7 +32,9 @@ Wednesday
 setting up lower and higher tresholds with related physicsbody categories
 
 ###Working on: 
-trying to get the other platformgenerator to work. Somehow the platforms don't render on the screen and not in the sequence "platform-gap-platform" we'd like to see. Trying to get the coordinate systems to match each other...
+testing some physicsbody features like bounciness in 'restitution' 
+trying to get the other platformgenerator to work. 
+Somehow the platforms don't render on the screen and not in the sequence "platform-gap-platform" we'd like to see. Trying to get the coordinate systems to match each other...
 Also trying to tile the platform-sprites because the floor seems to be on the ground (as the player seems suspended in mid-air) but the floor doesn't render all the way
 
 
@@ -44,10 +46,12 @@ keep up with the amount of platforms that are on the screen and generate accordi
 Thursday
 -----------
 
-###Finished:
-
+###Finished: 
+code review with Gracia. Learned something about Android Studio. 
+Fixed the problem of the floating avatar: The platform-images didn't need to be tiled, but they were rendering offscreen.
 
 ###Working on:
+platforms platforms and more platforms, can't seem to figure out why the generation is not working the way it should. Trying to bind the platforms to the backgroundTest-node to keep track of the coordinate-system and children (although loading in the platforms in the platforms-array to also keep track of how many items are in play)
 
 
 ###To do:
