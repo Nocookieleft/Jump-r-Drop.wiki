@@ -30,10 +30,13 @@ Wednesday
 
 ###Finished:
 
-###Working on:
+###Working on: 
+trying to get the other platformgenerator to work. Somehow the platforms don't render on the screen and not in the sequence "platform-gap-platform" we'd like to see.
+
 
 ###To do:
-
+get the otherPlatformGenerator to work and generate platforms at the top of the screen.
+keep up with the amount of platforms that are on the screen and generate accordingly
 
 
 
