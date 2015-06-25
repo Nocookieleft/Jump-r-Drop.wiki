@@ -24,6 +24,19 @@ Tuesday
 - get the avatar to move around better... apparently one can use velocity of the physicsbody relating to the gravity sim
 
 
+
+Wednesday
+-----------
+
+###Finished:
+
+###Working on:
+
+###To do:
+
+
+
+
 Thursday
 -----------
 
