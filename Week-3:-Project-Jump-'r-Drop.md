@@ -28,20 +28,35 @@ Tuesday
 Wednesday
 -----------
 
-###Finished:
+###Finished: 
+setting up lower and higher tresholds with related physicsbody categories
 
 ###Working on: 
-trying to get the other platformgenerator to work. Somehow the platforms don't render on the screen and not in the sequence "platform-gap-platform" we'd like to see.
+trying to get the other platformgenerator to work. Somehow the platforms don't render on the screen and not in the sequence "platform-gap-platform" we'd like to see. Trying to get the coordinate systems to match each other...
+Also trying to tile the platform-sprites because the floor seems to be on the ground (as the player seems suspended in mid-air) but the floor doesn't render all the way
 
 
 ###To do:
 get the otherPlatformGenerator to work and generate platforms at the top of the screen.
-keep up with the amount of platforms that are on the screen and generate accordingly
-
+keep up with the amount of platforms that are on the screen and generate according to how many platforms are on the screen
 
 
 Thursday
 -----------
+
+###Finished:
+
+
+###Working on:
+
+
+###To do:
+get a restart button and a pause screen
+
+
+
+Friday
+-------
 
 ###Finished:
 
