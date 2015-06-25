@@ -1,6 +1,9 @@
 **new this week:** working with detecting collision in physicsbody. Learned the difference between collisionBitMask and contactTestBitMask. Contemplating on altering some physicsbodies according to the position of the avatar sprite node... 
 Tresholds! We now have a treshold running through the middle of the screen
 
+
+***
+
 Tuesday
 ---------
 
@@ -24,6 +27,8 @@ Tuesday
 - get the avatar to move around better... apparently one can use velocity of the physicsbody relating to the gravity sim
 
 
+***
+
 
 Wednesday
 -----------
@@ -42,6 +47,7 @@ Also trying to tile the platform-sprites because the floor seems to be on the gr
 get the otherPlatformGenerator to work and generate platforms at the top of the screen.
 keep up with the amount of platforms that are on the screen and generate according to how many platforms are on the screen
 
+***
 
 Thursday
 -----------
@@ -57,7 +63,7 @@ platforms platforms and more platforms, can't seem to figure out why the generat
 ###To do:
 get a restart button and a pause screen
 
-
+***
 
 Friday
 -------
@@ -69,8 +75,8 @@ making a floor-image to work for the sprite
 
 ###Working on:
 refine the workings of the paused game and pause-menu 
+(the avatar not jumping when you pause the game or the gravity still having effect on the avatar)
 
 ###To do:
 get one of the two of the platform generators to work as preferred. 
-
 
